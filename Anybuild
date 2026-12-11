@@ -12,8 +12,8 @@ config = laravel_config(
     php_version = "8.3.29",
     php_public_dir = "public",
     commands = {
-        "start": "php artisan storage:link --force && php -S 0.0.0.0:8080 -t public",
-        "after_deploy": "php artisan migrate --force",
+        "start": "php -S 0.0.0.0:8080 -t public",
+        "after_deploy": "php artisan storage:link --force && php artisan migrate --force",
     },
 )
 
